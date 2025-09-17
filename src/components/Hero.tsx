@@ -1,12 +1,15 @@
 import { Download, MessageCircle, Code, Zap, Shield } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
-import imagen from '../image/imagen2.png'
+import avatar from '../image/imagen2.png'
 
 const Hero = () => {
   const { t } = useLanguage();
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-600 via-purple-700 to-purple-800 dark:from-purple-800 dark:via-purple-900 dark:to-black text-white pt-14 relative overflow-hidden">
+    <section
+      id="hero"
+      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-600 via-purple-700 to-purple-800 dark:from-purple-800 dark:via-purple-900 dark:to-black text-white pt-14 relative overflow-hidden"
+    >
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-yellow-400/10 rounded-full blur-3xl animate-pulse"></div>
@@ -30,8 +33,8 @@ const Hero = () => {
         ))}
       </div>
 
-      <div className=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="mb-12 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left side - Content */}
           <div className="space-y-8">
             <div className="space-y-4">
@@ -71,7 +74,7 @@ const Hero = () => {
             </div>
 
             {/* Action buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 ">
+            <div className="flex flex-col sm:flex-row gap-4">
               <button className="group bg-yellow-400 text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-yellow-300 transition-all duration-300 inline-flex items-center justify-center gap-3 hover:scale-105 hover:shadow-2xl hover:shadow-yellow-400/25">
                 <Download className="h-5 w-5 group-hover:animate-bounce" />
                 {t('hero.downloadCV')}
@@ -81,13 +84,10 @@ const Hero = () => {
                 {t('hero.letsTalk')}
               </button>
             </div>
-
-            
-            </div>
           </div>
 
           {/* Right side - Image with futuristic effects */}
-          <div className="relative flex justify-center lg:justify-end">
+          <div className="relative flex justify-center lg:justify-end self-start">
             <div className="relative">
               {/* Outer glow ring */}
               <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-r from-yellow-400/20 to-purple-400/20 blur-xl animate-pulse"></div>
@@ -102,12 +102,10 @@ const Hero = () => {
               <div className="relative w-80 h-80 rounded-full overflow-hidden border-4 border-white/20 shadow-2xl backdrop-blur-sm">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-yellow-400/20"></div>
                 <img 
-                  src= {imagen}
+                  src={avatar}
                   alt="Barbara Córdova"
                   className="w-full h-full object-cover relative z-10"
                 />
-                
-                {/* Overlay effects */}
                 <div className="absolute inset-0 bg-gradient-to-t from-purple-900/30 to-transparent z-20"></div>
               </div>
 
@@ -124,6 +122,7 @@ const Hero = () => {
             </div>
           </div>
         </div>
+      </div>
 
       {/* Bottom gradient fade */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white dark:from-gray-900 to-transparent"></div>
