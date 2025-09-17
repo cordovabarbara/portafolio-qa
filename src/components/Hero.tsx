@@ -1,4 +1,3 @@
-import React from 'react';
 import { Download, MessageCircle, Code, Zap, Shield } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 
