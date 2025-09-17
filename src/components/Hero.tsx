@@ -1,5 +1,6 @@
 import { Download, MessageCircle, Code, Zap, Shield } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import imagen from '../image/imagen2.png'
 
 const Hero = () => {
   const { t } = useLanguage();
@@ -29,8 +30,8 @@ const Hero = () => {
         ))}
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className=" max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="mb-12 grid lg:grid-cols-2 gap-12 items-center">
           {/* Left side - Content */}
           <div className="space-y-8">
             <div className="space-y-4">
@@ -70,7 +71,7 @@ const Hero = () => {
             </div>
 
             {/* Action buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 ">
               <button className="group bg-yellow-400 text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-yellow-300 transition-all duration-300 inline-flex items-center justify-center gap-3 hover:scale-105 hover:shadow-2xl hover:shadow-yellow-400/25">
                 <Download className="h-5 w-5 group-hover:animate-bounce" />
                 {t('hero.downloadCV')}
@@ -81,20 +82,7 @@ const Hero = () => {
               </button>
             </div>
 
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
-              <div className="text-center">
-                <div className="text-2xl font-bold text-yellow-400">5+</div>
-                <div className="text-sm text-purple-200">Years Experience</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl font-bold text-yellow-400">100+</div>
-                <div className="text-sm text-purple-200">Tests Automated</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl font-bold text-yellow-400">50+</div>
-                <div className="text-sm text-purple-200">Bugs Found</div>
-              </div>
+            
             </div>
           </div>
 
@@ -114,7 +102,7 @@ const Hero = () => {
               <div className="relative w-80 h-80 rounded-full overflow-hidden border-4 border-white/20 shadow-2xl backdrop-blur-sm">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-yellow-400/20"></div>
                 <img 
-                  src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg" 
+                  src= {imagen}
                   alt="Barbara Córdova"
                   className="w-full h-full object-cover relative z-10"
                 />
@@ -136,7 +124,6 @@ const Hero = () => {
             </div>
           </div>
         </div>
-      </div>
 
       {/* Bottom gradient fade */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white dark:from-gray-900 to-transparent"></div>
